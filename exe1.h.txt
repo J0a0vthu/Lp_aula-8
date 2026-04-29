@@ -1,0 +1,16 @@
+#include <stdio.h>
+
+void lanca(int numero) {
+    printf("Numero recebido na funcao lanca(): %d\n", numero);
+}
+
+int main() {
+    int num;
+
+    printf("Digite um numero: ");
+    scanf("%d", &num);
+
+    lanca(num);
+
+    return 0;
+}
